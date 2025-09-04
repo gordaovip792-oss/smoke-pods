@@ -1,357 +1,256 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Catálogo • Smoke Brasil</title>
-  <meta name="description" content="Catálogo de Pods descartáveis. Peça pelo WhatsApp." />
-  <link rel="preconnect" href="https://www.smokebrasil.com" crossorigin />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMOKE PODS - Catálogo</title>
   <style>
-    :root {
-      --bg: #0b0b0b;
-      --card: #151515;
-      --text: #eaeaea;
-      --muted: #b8b8b8;
-      --brand: #25D366;
-    }
-    * { box-sizing: border-box; }
     body {
+      font-family: Arial, sans-serif;
       margin: 0;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
+      padding: 0;
+      background: #f4f4f4;
     }
     header {
-      position: sticky; top: 0; z-index: 100;
-      backdrop-filter: saturate(1.2) blur(6px);
-      background: rgba(11,11,11,0.7);
-      border-bottom: 1px solid #222;
-    }
-    .wrap { max-width: 1100px; margin: 0 auto; padding: 18px 14px; }
-    h1 { font-size: clamp(20px, 4vw, 32px); margin: 0 0 2px; }
-    .sub { color: var(--muted); font-size: 14px; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-      gap: 16px;
-      padding: 22px 14px 64px;
-      max-width: 1100px; margin: 0 auto;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid #222;
-      border-radius: 16px;
-      overflow: hidden;
-      display: flex; flex-direction: column;
-      box-shadow: 0 6px 18px rgba(0,0,0,0.25);
-    }
-    .card img { width: 100%; height: 220px; object-fit: cover; background:#0f0f0f; }
-    .info { padding: 12px; display: grid; gap: 6px; }
-    .info h3 { margin: 0; font-size: 16px; line-height: 1.2; }
-    .variant { color: var(--muted); font-weight: 500; }
-    .price { margin: 2px 0 8px; font-weight: 700; font-size: 15px; }
-    .btn {
-      text-decoration: none;
-      display: inline-block;
+      background: #111;
+      color: #fff;
+      padding: 20px;
       text-align: center;
-      padding: 10px 12px;
-      border-radius: 999px;
-      background: var(--brand);
-      color: #001b07;
-      font-weight: 700;
-      transition: transform .12s ease, box-shadow .12s ease;
     }
-    .btn:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(37,211,102,.35); }
-    .top-cta {
-      display:flex; gap:10px; margin-top:8px; flex-wrap:wrap;
+    header img {
+      max-width: 150px;
+      margin-bottom: 10px;
     }
-    .pill {
-      border:1px solid #2a2a2a; border-radius: 999px; padding:8px 12px; color:var(--muted);
-      text-decoration:none;
+    h1 {
+      margin: 0;
+      font-size: 24px;
     }
-    footer { color: #8a8a8a; font-size: 12px; text-align:center; padding: 30px 0 60px; }
+    .catalog {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+    .product {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 15px;
+      text-align: center;
+    }
+    .product img {
+      width: 100%;
+      height: 220px;
+      object-fit: contain;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .product h2 {
+      font-size: 18px;
+      margin: 8px 0;
+    }
+    .product p {
+      font-size: 16px;
+      margin: 5px 0;
+      color: #444;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #25D366;
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #128C7E;
+    }
   </style>
 </head>
 <body>
   <header>
-    <div class="wrap">
-      <h1>Catálogo • Smoke Brasil</h1>
-      <div class="sub">Vendas somente pelo WhatsApp</div>
-      <div class="top-cta">
-        <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20do%20cat%C3%A1logo." target="_blank" rel="noopener">Falar no WhatsApp</a>
-        <a class="pill" href="https://www.smokebrasil.com/catalogo-podsdescartaveis/" target="_blank" rel="noopener">Site de Referência</a>
-      </div>
-    </div>
+    <img src="logo-smokepods.webp" alt="Logo SMOKE PODS">
+    <h1>SMOKE PODS</h1>
   </header>
-  <main class="grid">
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2025/04/Telegram_image_3.jpg" alt="IGNITE MIX 40K" loading="lazy" />
-        <div class="info">
-          <h3>IGNITE MIX <span class="variant">40K</span></h3>
-          <p class="price">R$250</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20IGNITE%20MIX%2040K%20-%20R$250." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2025/04/Telegram_image_1.jpg" alt="IGNITE 40K" loading="lazy" />
-        <div class="info">
-          <h3>IGNITE <span class="variant">40K</span></h3>
-          <p class="price">R$250</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20IGNITE%2040K%20-%20R$250." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2024/12/ELFBAR-KING-40000-1024x1024.png" alt="ELFBAR 40K" loading="lazy" />
-        <div class="info">
-          <h3>ELFBAR <span class="variant">40K</span></h3>
-          <p class="price">R$225</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20ELFBAR%2040K%20-%20R$225." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2024/12/NIKBAR-40000-1024x1024.png" alt="NIKBAR 40K" loading="lazy" />
-        <div class="info">
-          <h3>NIKBAR <span class="variant">40K</span></h3>
-          <p class="price">R$200</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20NIKBAR%2040K%20-%20R$200." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2024/12/WAKA-36000-1024x1024.png" alt="IGNITE 30K" loading="lazy" />
-        <div class="info">
-          <h3>IGNITE <span class="variant">30K</span></h3>
-          <p class="price">R$225</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20IGNITE%2030K%20-%20R$225." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2024/12/IGNITE-5000-V50-BLACK-EDITION-1024x1024.png" alt="SEX ADDICT 28K" loading="lazy" />
-        <div class="info">
-          <h3>SEX ADDICT <span class="variant">28K</span></h3>
-          <p class="price">R$225</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20SEX%20ADDICT%2028K%20-%20R$225." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2024/12/WAKA-36000-1024x1024.png" alt="WAKA 36K" loading="lazy" />
-        <div class="info">
-          <h3>WAKA <span class="variant">36K</span></h3>
-          <p class="price">R$175</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20WAKA%2036K%20-%20R$175." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2024/12/IGNITE-25000-1024x1024.png" alt="IGNITE 25K" loading="lazy" />
-        <div class="info">
-          <h3>IGNITE <span class="variant">25K</span></h3>
-          <p class="price">R$200</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20IGNITE%2025K%20-%20R$200." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2024/12/LIFEPOD-2-REFIL-1024x1024.png" alt="LIFEPOD SÓ REFIL 10K" loading="lazy" />
-        <div class="info">
-          <h3>LIFEPOD SÓ REFIL <span class="variant">10K</span></h3>
-          <p class="price">R$125</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20LIFEPOD%20S%C3%93%20REFIL%2010K%20-%20R$125." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2025/02/ELFBAR-30000-1024x1024.png" alt="ELFBAR 30K" loading="lazy" />
-        <div class="info">
-          <h3>ELFBAR <span class="variant">30K</span></h3>
-          <p class="price">R$200</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20ELFBAR%2030K%20-%20R$200." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2024/12/LOSTMARY-MIXER-30000-1024x1024.png" alt="LOST MARY 30K" loading="lazy" />
-        <div class="info">
-          <h3>LOST MARY <span class="variant">30K</span></h3>
-          <p class="price">R$200</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20LOST%20MARY%2030K%20-%20R$200." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2025/02/OXBAR-30000-1024x1024.png" alt="OXBAR 30K" loading="lazy" />
-        <div class="info">
-          <h3>OXBAR <span class="variant">30K</span></h3>
-          <p class="price">R$175</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20OXBAR%2030K%20-%20R$175." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2025/02/WAKA-25000-1024x1024.png" alt="WAKA 25K" loading="lazy" />
-        <div class="info">
-          <h3>WAKA <span class="variant">25K</span></h3>
-          <p class="price">R$150</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20WAKA%2025K%20-%20R$150." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2024/12/IGNITE-V120-1024x1024.png" alt="IGNITE V120 12K" loading="lazy" />
-        <div class="info">
-          <h3>IGNITE V120 <span class="variant">12K</span></h3>
-          <p class="price">R$150</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20IGNITE%20V120%2012K%20-%20R$150." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2025/02/GEEKBAR-25K-PUFFS-1024x1024.png" alt="GEEKBAR 25K" loading="lazy" />
-        <div class="info">
-          <h3>GEEKBAR <span class="variant">25K</span></h3>
-          <p class="price">R$200</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20GEEKBAR%2025K%20-%20R$200." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2024/12/LOST-MARY-20000-1024x1024.png" alt="LOST MARY 20K" loading="lazy" />
-        <div class="info">
-          <h3>LOST MARY <span class="variant">20K</span></h3>
-          <p class="price">R$175</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20LOST%20MARY%2020K%20-%20R$175." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2024/12/IGNITE-8000-1024x1024.png" alt="IGNITE 8K" loading="lazy" />
-        <div class="info">
-          <h3>IGNITE <span class="variant">8K</span></h3>
-          <p class="price">R$125</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20IGNITE%208K%20-%20R$125." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2025/04/NIKBAR-25000-1024x1024.png" alt="NIKBAR 25K" loading="lazy" />
-        <div class="info">
-          <h3>NIKBAR <span class="variant">25K</span></h3>
-          <p class="price">R$175</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20NIKBAR%2025K%20-%20R$175." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2024/12/NIKBAR-15K-PUFFS-1024x1024.png" alt="NIKBAR 15K" loading="lazy" />
-        <div class="info">
-          <h3>NIKBAR <span class="variant">15K</span></h3>
-          <p class="price">R$125</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20NIKBAR%2015K%20-%20R$125." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2025/02/NIKBAR-10000-1024x1024.png" alt="NIKBAR 10K" loading="lazy" />
-        <div class="info">
-          <h3>NIKBAR <span class="variant">10K</span></h3>
-          <p class="price">R$125</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20NIKBAR%2010K%20-%20R$125." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2025/02/SPACEMAN-20000-1024x1024.png" alt="SPACEMAN 20K" loading="lazy" />
-        <div class="info">
-          <h3>SPACEMAN <span class="variant">20K</span></h3>
-          <p class="price">R$125</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20SPACEMAN%2020K%20-%20R$125." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2025/01/HQD-CLICK-APARELHO-1024x1024.png" alt="HQD CLICK BATERIA" loading="lazy" />
-        <div class="info">
-          <h3>HQD CLICK <span class="variant">BATERIA</span></h3>
-          <p class="price">R$100</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20HQD%20CLICK%20BATERIA%20-%20R$100." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2025/01/HQD-REFIL-20000-1024x1024.png" alt="HQD CLICK REFIL 20K" loading="lazy" />
-        <div class="info">
-          <h3>HQD CLICK <span class="variant">REFIL 20K</span></h3>
-          <p class="price">R$100</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20HQD%20CLICK%20REFIL%2020K%20-%20R$100." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2024/12/ELFBAR-CLICK-16000-1024x1024.png" alt="ELFBAR EW REFIL 16K" loading="lazy" />
-        <div class="info">
-          <h3>ELFBAR EW <span class="variant">REFIL 16K</span></h3>
-          <p class="price">R$125</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20ELFBAR%20EW%20REFIL%2016K%20-%20R$125." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2025/02/OXBAR-9500-1024x1024.png" alt="OXBAR 9500" loading="lazy" />
-        <div class="info">
-          <h3>OXBAR <span class="variant">9500</span></h3>
-          <p class="price">R$100</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20OXBAR%209500%20-%20R$100." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2024/12/IGNITE-5000-V50-BLACK-EDITION-1024x1024.png" alt="IGNITE 5K" loading="lazy" />
-        <div class="info">
-          <h3>IGNITE <span class="variant">5K</span></h3>
-          <p class="price">R$100</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20IGNITE%205K%20-%20R$100." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2024/12/RABBEATS-10K-1024x1024.png" alt="RABBEATS 10K" loading="lazy" />
-        <div class="info">
-          <h3>RABBEATS <span class="variant">10K</span></h3>
-          <p class="price">R$100</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20RABBEATS%2010K%20-%20R$100." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2025/01/MOSMO-15000-1024x1024.png" alt="MOSMO 15K" loading="lazy" />
-        <div class="info">
-          <h3>MOSMO <span class="variant">15K</span></h3>
-          <p class="price">R$90</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20MOSMO%2015K%20-%20R$90." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-      <div class="card">
-        <img src="https://www.smokebrasil.com/wp-content/uploads/2025/02/HQD-5K-1024x1024.png" alt="HQD 5K" loading="lazy" />
-        <div class="info">
-          <h3>HQD <span class="variant">5K</span></h3>
-          <p class="price">R$75</p>
-          <a class="btn" href="https://wa.me/5521997265816?text=Ol%C3%A1%21%20Quero%20HQD%205K%20-%20R$75." target="_blank" rel="noopener">Pedir no WhatsApp</a>
-        </div>
-      </div>
-    
-  </main>
-  <footer>
-    <div>Catálogo não oficial baseado em Smoke Brasil. Imagens e preços conforme divulgação pública.</div>
-  </footer>
-  <script>
-    // No JS required; all links são diretos para o WhatsApp com mensagem pre-preenchida.
-  </script>
+
+  <div class="catalog">
+    <div class="product">
+      <img src="https://i.imgur.com/8pE6yKn.jpg" alt="IGNITE 40K">
+      <h2>IGNITE 40K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20IGNITE 40K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/IMflQ2B.jpg" alt="ELFBAR 40K">
+      <h2>ELFBAR 40K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20ELFBAR 40K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/h0Dyjrp.jpg" alt="NIKBAR 40K">
+      <h2>NIKBAR 40K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20NIKBAR 40K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/TT0rH6P.jpg" alt="IGNITE 30K">
+      <h2>IGNITE 30K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20IGNITE 30K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/yAGb9tR.jpg" alt="SEX ADDICT 28K">
+      <h2>SEX ADDICT 28K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20SEX ADDICT 28K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/VsuyqKo.jpg" alt="WAKA 36K">
+      <h2>WAKA 36K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20WAKA 36K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/1kH4Ods.jpg" alt="IGNITE 25K">
+      <h2>IGNITE 25K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20IGNITE 25K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/Avv56Ww.jpg" alt="LIFEPOD 10K">
+      <h2>LIFEPOD 10K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20LIFEPOD 10K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/Lh5fqLm.jpg" alt="ELFBAR 30K">
+      <h2>ELFBAR 30K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20ELFBAR 30K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/Jji3rDR.jpg" alt="LOST MARY 30K">
+      <h2>LOST MARY 30K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20LOST MARY 30K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/J6i0H0A.jpg" alt="OXBAR 30K">
+      <h2>OXBAR 30K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20OXBAR 30K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/QUhg66O.jpg" alt="WAKA 25K">
+      <h2>WAKA 25K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20WAKA 25K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/0AG27Kt.jpg" alt="IGNITE 12K">
+      <h2>IGNITE 12K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20IGNITE 12K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/tnspDiY.jpg" alt="GEEKBAR 25K">
+      <h2>GEEKBAR 25K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20GEEKBAR 25K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/cKxTRvZ.jpg" alt="LOST MARY 20K">
+      <h2>LOST MARY 20K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20LOST MARY 20K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/ZllqQfJ.jpg" alt="IGNITE 8K">
+      <h2>IGNITE 8K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20IGNITE 8K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/VdWo7w9.jpg" alt="NIKBAR 25K">
+      <h2>NIKBAR 25K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20NIKBAR 25K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/7ylYUvN.jpg" alt="NIKBAR 15K">
+      <h2>NIKBAR 15K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20NIKBAR 15K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/sOHWoab.jpg" alt="NIKBAR 10K">
+      <h2>NIKBAR 10K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20NIKBAR 10K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/9FJ3z7L.jpg" alt="SPACEMAN 20K">
+      <h2>SPACEMAN 20K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20SPACEMAN 20K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/tNbcI1Z.jpg" alt="HQD CLICK">
+      <h2>HQD CLICK</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20HQD CLICK" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/AmwByYP.jpg" alt="HQD REFIL 20K">
+      <h2>HQD REFIL 20K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20HQD REFIL 20K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/FPOpnH6.jpg" alt="ELFBAR EW 16K">
+      <h2>ELFBAR EW 16K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20ELFBAR EW 16K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/UM7t8P4.jpg" alt="OXBAR 9500">
+      <h2>OXBAR 9500</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20OXBAR 9500" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/Bg9J5Cp.jpg" alt="IGNITE 5K">
+      <h2>IGNITE 5K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20IGNITE 5K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/GcYnqkC.jpg" alt="RABBEATS 10K">
+      <h2>RABBEATS 10K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20RABBEATS 10K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/BFhFgb8.jpg" alt="MOSMO 15K">
+      <h2>MOSMO 15K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20MOSMO 15K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/JUnzTp1.jpg" alt="HQD 5K">
+      <h2>HQD 5K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20HQD 5K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/ubG6yCZ.jpg" alt="FUNKY LANDS 7K">
+      <h2>FUNKY LANDS 7K</h2>
+      <p>Preço: R$ 250</p>
+      <a class="btn" href="https://wa.me/5521997265816?text=Olá,%20tenho%20interesse%20no%20produto%20FUNKY LANDS 7K" target="_blank">Pedir no WhatsApp</a>
+    </div>
+  </div>
 </body>
 </html>
